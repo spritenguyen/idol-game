@@ -9,8 +9,8 @@ Game quản lý idol nữ (singer/actress) bằng AI Gemini + Wikipedia.
 
 ## Tech
 - HTML + CSS + Vanilla JS (ES6 Modules)
-- Gemini 1.5 Flash
+- Gemini 3.0 Flash v1beta
 - Wikipedia API
 
 ## Deploy
-Chơi ngay: https://tênuser.github.io/idol-interaction-game
+Chơi ngay: https://spritenguyen.github.io/idol-game
