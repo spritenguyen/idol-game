@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>IDOL INTERACTION</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+	<div id="dayBanner" class="day-banner"></div>
+	<div id="monthlyOverlay" class="monthly-overlay">
+    <div id="monthlyContent" class="monthly-content"></div>
+	</div>
+    <header>
+        <h1>IDOL INTERACTION GAME</h1>
+    </header>
+
+    <div class="top-bar">
+        <input type="text" id="apiKeyInput" placeholder="Enter Gemini API Key">
+        <button id="saveKeyBtn">Save API</button>
+    </div>
+
+    <div class="main-layout">
+
+        <!-- LEFT -->
+        <div class="left-panel">
+            <h3>Search Idol</h3>
+            <input type="text" id="searchInput" placeholder="Search female idol...">
+            <button id="searchBtn">Search</button>
+
+            <ul id="results"></ul>
+
+            <h3>Saved Characters</h3>
+            <ul id="savedList"></ul>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="right-panel">
+            <div id="characterInfo">
+                <p>Select a character</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="chat-container">
+        <div id="chatBox" class="chat-box"></div>
+
+        <div class="chat-input">
+            <input type="text" id="userMessage" placeholder="Nhập tin nhắn...">
+            <button id="sendBtn">Send</button>
+        </div>
+    </div>
+
+</div>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
